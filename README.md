@@ -13,10 +13,16 @@ Marine Corps veteran. I run [Bruce Works LLC](https://bruceworks.net).
 
 ## What I'm building
 
-| | |
-| --- | --- |
-| [**Baselyn**](https://baselynos.app) | A home base for you and your AI crew. It runs on your own computer, and your phone keeps you in charge. Private beta for iPhone, iPad, Android, Mac and Linux. |
-| [**Redlyn**](https://redlyn.app) | An iPhone mileage and car app that logs your drives on its own. Coming to the App Store. ([overview](https://github.com/whosebruce/redlyn-showcase)) |
+<table>
+<tr>
+<td><a href="https://baselynos.app"><b>Baselyn</b></a></td>
+<td>A home base for you and your AI crew. It runs on your own computer, and your phone keeps you in charge. Private beta for iPhone, iPad, Android, Mac and Linux.</td>
+</tr>
+<tr>
+<td><a href="https://redlyn.app"><b>Redlyn</b></a></td>
+<td>An iPhone mileage and car app that logs your drives on its own. Coming to the App Store. (<a href="https://github.com/whosebruce/redlyn-showcase">overview</a>)</td>
+</tr>
+</table>
 
 Most of my work is in private repos, so the green squares tell you more than the repo list does.
 
