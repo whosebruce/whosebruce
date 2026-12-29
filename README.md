@@ -1,68 +1,56 @@
 # Bruce
 
-**I build websites for local businesses, and workflow tools and AI systems for owners and agencies. San Diego, California.**
+**I build apps, AI agents and tools that take the busywork off people's hands. San Diego, California.**
 
-I run [Bruce Works LLC](https://bruceworks.net).
+Marine Corps veteran. I run [Bruce Works LLC](https://bruceworks.net).
 
 ## Latest
 
 <!-- Add one line at a time. Newest on top. -->
 
+- Dec 2026: [Baselyn](https://baselynos.app) is in private beta. [Get early access](https://baselynos.app).
 - Nov 2026: Free homepage previews for local businesses with no website. [See how it works](https://bruceworks.net/websites/).
 
-## Local business?
+## What I'm building
 
-No website yet? I build your homepage first, with your business on it, and send you the link. You see it before you pay anything.
-
-- **One-page website, $500.** You pay when you're happy with it. Nothing goes live until then.
-- **Custom website, $1,500.** Up to 5 pages. Half to start, half when you're happy.
-- **Already have a site?** The free Local Presence Report shows what can stop a new customer from reaching you. The $450 Fix Sprint fixes it.
-
-[See the details](https://bruceworks.net/websites/) · [Book a free call](https://bruceworks.net/book/?event=fit) · (866) 829-6757
-
-## Agency or prime contractor?
-
-[Government capabilities](https://bruceworks.net/government-capabilities/) · [Capability statement (PDF)](https://bruceworks.net/documents/Bruce-Works-LLC-Capability-Statement.pdf)
-
-## Client websites
-
-Delivered work, live now.
-
-| Site | Built for |
+| | |
 | --- | --- |
-| [kitsapmobilebrakes.com](https://kitsapmobilebrakes.com) ([repo](https://github.com/whosebruce/kitsap-mobile-brakes-website)) | Kitsap Mobile Brakes & Oil: services, prices and tap-to-call for a mobile mechanic. |
-| [islanddelicacy.com](https://islanddelicacy.com) | Island Delicacy: a preorder kitchen in San Diego, with ordering and checkout through Square. |
-| [wakandaboy100.com](https://wakandaboy100.com) ([repo](https://github.com/whosebruce/wakandaboy100)) | WAKANDABOY100: artist portfolio with videos, music links, booking and merch. |
+| [**Baselyn**](https://baselynos.app) | A home base for you and your AI crew. It runs on your own computer, and your phone keeps you in charge. Private beta for iPhone, iPad, Android, Mac and Linux. |
+| [**Redlyn**](https://redlyn.app) | An iPhone mileage and car app that logs your drives on its own. Coming to the App Store. ([overview](https://github.com/whosebruce/redlyn-showcase)) |
+
+Most of my work is in private repos, so the green squares tell you more than the repo list does.
+
+## What are you still doing by hand every week?
+
+That's where I start. Sometimes the fix is an AI agent, sometimes an app, sometimes just a better website.
+
+- **Local business:** [see your homepage before you pay anything](https://bruceworks.net/websites/).
+- **Agency or prime contractor:** [government capabilities](https://bruceworks.net/government-capabilities/) · [capability statement (PDF)](https://bruceworks.net/documents/Bruce-Works-LLC-Capability-Statement.pdf)
+
+[Book a free call](https://bruceworks.net/book/?event=fit) · (866) 829-6757
+
+## Client work
+
+- [islanddelicacy.com](https://islanddelicacy.com): a preorder kitchen in San Diego, with checkout through Square.
+- [kitsapmobilebrakes.com](https://kitsapmobilebrakes.com): services, prices and tap-to-call for a mobile mechanic.
+- [wakandaboy100.com](https://wakandaboy100.com): an artist's videos, music, booking and merch.
 
 [All case studies](https://bruceworks.net/case-studies/)
 
-## Tools and systems
+## Tools you can use
 
-My own products, public tools and sanitized examples. These aren't client deliverables.
+- [Client Intel Dashboard](https://github.com/whosebruce/client-intel-dashboard): turns spreadsheets and text messages into a client map and follow-up list.
+- [Local-First AI Receptionist](https://github.com/whosebruce/local-first-ai-receptionist): an AI receptionist where the owner decides what it's allowed to do.
+- [AI Agent SMS CRM Extractor](https://github.com/whosebruce/ai-agent-sms-crm-extractor): turns contacts and Android text backups into clean customer records.
+- [Presence Stack](https://github.com/whosebruce/presence-stack): a private starting point for running your online presence with an AI agent.
+- [Hermes Discord Admin Pack](https://github.com/whosebruce/hermes-discord-admin-pack): lets a Hermes agent help run a Discord server.
+- [Homelab Portfolio](https://github.com/whosebruce/homelab-portfolio): how I run my own servers and AI agents.
 
-| Project | What it does |
-| --- | --- |
-| [Redlyn](https://redlyn.app) ([overview](https://github.com/whosebruce/redlyn-showcase)) | My own iPhone mileage and car app with its own server. In TestFlight, coming to the App Store. |
-| [Client Intel Dashboard](https://github.com/whosebruce/client-intel-dashboard) | Turns CRM spreadsheets and SMS exports into a client map and follow-up queue for a small business. |
-| [Local-First AI Receptionist](https://github.com/whosebruce/local-first-ai-receptionist) | A tiered, tool-isolated AI receptionist with owner-controlled trust boundaries and offline security verification. |
-| [AI Agent SMS CRM Extractor](https://github.com/whosebruce/ai-agent-sms-crm-extractor) | Converts contacts and Android SMS backups into structured CRM data for safe agent workflows. |
-| [Presence Stack](https://github.com/whosebruce/presence-stack) | A privacy-first, agent-readable harness for turning a fresh Hermes Agent into an owner-controlled digital presence. |
-| [Hermes Discord Admin Pack](https://github.com/whosebruce/hermes-discord-admin-pack) | A sanitized patch and setup guide for extending Discord administration through Hermes Agent. |
-| [Homelab Portfolio](https://github.com/whosebruce/homelab-portfolio) | A sanitized view of the infrastructure, security boundaries, operations and role-separated AI agents I run. |
+## How I work
 
-I use AI-assisted development heavily, but generated code is only part of the job. I define the requirements, design the architecture, manage deployment, test real behavior and verify the result.
+I build with a crew of AI agents, and they write a lot of the code. I decide what gets built, how it fits together and what ships. Then I check that it really works.
 
-## Working toolkit
-
-- **Infrastructure:** Proxmox VE, Linux, self-hosted services, virtualization
-- **Networking:** Tailscale, Cloudflare, DNS, secure remote connectivity
-- **Development:** Python, TypeScript, HTML/CSS, Git, GitHub, AI-assisted development
-- **Systems integration:** APIs, automation, agent tooling, business workflow design
-- **Hands-on work:** electrical, carpentry, custom furniture, residential projects
-
-## Background
-
-I'm a Marine Corps veteran. Bruce Works started as a handyman company, and the habits came with it: find the real problem, fix it right, leave it cleaner than you found it.
+**Toolkit:** Python, TypeScript, Swift, Linux, Proxmox, Docker, Tailscale, Cloudflare. Also electrical, carpentry and custom furniture. Bruce Works started as a handyman company, and the habits stuck: find the real problem, fix it right, leave it cleaner than you found it.
 
 ## Rules I work by
 
